@@ -18,18 +18,18 @@ const Projects = () => {
           href="https://devpost.com/software/travel-log-7yckum"
           description="Travel recommendation website that lets users track trips and discover destinations powered by AI suggestions."
         />
-        <ProjectCard
+        {/* <ProjectCard
           src="/emotional.png"
           title="Emotional Diary"
           href="https://emotion-diary-pied-five.vercel.app/"
           description="This is my first Next.js project. It’s a simple webpage built using basic React features such as useState and useMemo."
-        />
-        <ProjectCard
+        /> */}
+        {/* <ProjectCard
           src="/SpaceWebsite.png"
           title="Jake's Portfolio"
           href="https://jake-portfolio-one.vercel.app/"
           description="A frontend-focused portfolio using Three.js and Framer Motion to deliver interactive 3D visuals and smooth animations."
-        />
+        /> */}
         <ProjectCard
           src="/creativeCoding.png"
           title="Creative Coding Lab"
@@ -37,17 +37,19 @@ const Projects = () => {
           description="An interactive 3D website built with React Three Fiber that blends real-time physics and cinematic camera work for a dynamic, immersive experience."
         />
         <ProjectCard
-          src="/CardImage.png"
-          title="Test3"
+          src="/Hoo-path.png"
+          title="Hoo-Path"
+          href="https://devpost.com/software/hoos-path"
+          description="Hoos Path helps women find safer routes and walking companions.
+Users can view nearby offenders on the map, create a “Walk Together” post,
+and get matched with verified users to walk together safely."
+        />
+        {/* <ProjectCard
+          src="/Hoo-path.png"
+          title="CanvasNote"
           href="https://devpost.com/software/travel-log-7yckum"
           description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-        />
-        <ProjectCard
-          src="/CardImage.png"
-          title="Test4"
-          href="https://devpost.com/software/travel-log-7yckum"
-          description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-        />
+        /> */}
       </div>
     </section>
   );
